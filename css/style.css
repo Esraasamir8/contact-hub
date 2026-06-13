@@ -1,0 +1,340 @@
+body{
+    background-color: #F7F9FC;
+}
+:root {
+    --bg: #f4f6fb;
+    --card: #fff;
+    --primary: #4f46e5;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --radius: 14px;
+    --accent: #6366f1;
+
+
+    --purple-color: #7F22FE;
+    --purple-bgcolor: #EDE9FE;
+
+}
+.purple-color {
+    color: var(--purple-color) !important;
+}
+
+.text-bg-purple {
+    background-color: var(--purple-bgcolor) !important;
+}
+
+.container-80 {
+    width: 80%;
+    margin: auto;
+}
+
+/*header*/
+.navbar{
+    background-color: #FDFEFE !important;
+}
+.add-btn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+.add-btn:hover {
+    opacity: .85;
+    transform: scale(1.05);
+}
+
+/* stats */
+.stat {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.stat:hover {
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+
+/*search*/
+.search i {
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.search input {
+    padding: 0.75rem 1rem 0.75rem 3rem;
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    transition: 0.2s;
+}
+
+.search input:focus {
+    outline: none;
+    border-color: #B895FF;
+    box-shadow: 0 0 6px rgba(79, 70, 229, .3);
+}
+
+
+
+/* cards */
+.card {
+    border: 1px solid #e0e0e0;
+}
+
+/*grid*/
+.grid i {
+    font-size: 10px;
+    padding: 10px;
+}
+
+.emg-color,
+.fav-color {
+    background-color: #F8FAFC;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.emg-color:hover {
+    background-color: #FFF2F2;
+}
+
+.fav-color:hover {
+    background-color: #FFFBEB;
+}
+
+.card:hover {
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+
+}
+
+.avatar {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.small-avatar {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.icons i {
+    font-size: 16px;
+    color: gray;
+}
+
+.fav {
+    color: #facc15;
+}
+
+.modal {
+    backdrop-filter: blur(3px);
+}
+.modal-content {
+    max-width: 530px;
+    max-height: 90vh;
+    overflow-y: auto;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+    margin: auto;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 24px;
+    position: relative;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+    font-size: 14px;
+}
+
+.change-file {
+    cursor: pointer;
+    background-color: #F3F4F6;
+    transition: 0.2s;
+}
+
+.change-file:hover {
+    background-color: #E5E7EB;
+}
+
+.modal-content input,
+.modal-content select,
+.modal-content textarea {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+    background-color: #F9FAFB;
+}
+
+.modal-content select {
+    appearance: none;
+    cursor: pointer;
+}
+
+.modal-content input:focus,
+.modal-content select:focus,
+.modal-content textarea:focus {
+    border-color: #B895FF;
+    box-shadow: 0 0 6px rgba(79, 70, 229, .3);
+}
+
+.modal-content input[type="checkbox"] {
+    width: fit-content;
+    transform: scale(1.8);
+}
+
+.modal-content label {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: inline-block;
+    ;
+}
+
+.modal-content button {
+    padding: 12px 22px;
+    border-radius: 12px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.modal-content .add-btn {
+    background: var(--primary);
+    color: #fff;
+    width: 50%;
+}
+
+.modal-content .cancel-btn {
+    background: #9ca3af;
+    color: #fff;
+    width: 50%;
+}
+
+.modal-content .add-btn:hover,
+.modal-content .cancel-btn:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+}
+
+
+
+.favorite::after {
+    content: "\f005";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 2px;
+    background-color: #FFB900;
+    color: white;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    z-index: 2;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
+}
+
+.emergency::before {
+    content: "\f21e";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    bottom: -2px;
+    right: -2px;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 2px;
+    background-color: #FF2056;
+    color: white;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    z-index: 2;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
+}
+
+
+.counts {
+    font-size: 12px;
+}
+
+.buttons {
+    background: none;
+    border: none;
+}
+
+
+.star:hover {
+    color: #FFB900;
+    background-color: #dcdee1;
+}
+
+.heart:hover {
+    color: red;
+    background-color: #dcdee1;
+}
+
+.pen:hover {
+    color: purple;
+    background-color: #EEF2FF;
+}
+
+.trash:hover {
+    color: red;
+    background-color: #FFF1F2;
+}
+
+.active .fa-star {
+    color: #FFB900;
+    background-color: #FEF3C6;
+}
+
+.active .fa-heart-pulse {
+    color: red;
+    background-color: #FFE4E6;
+}
